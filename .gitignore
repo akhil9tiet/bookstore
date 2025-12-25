@@ -1,0 +1,20 @@
+# Maven
+target/
+**/target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build artifacts
+*.jar
+*.war
+*.ear
